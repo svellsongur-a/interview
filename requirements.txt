@@ -1,0 +1,29 @@
+# Core dependencies for Enterprise Document Parsing & QA System
+# Python >= 3.10
+
+# PDF Parsing
+PyMuPDF>=1.23.0       # PDF text & structure extraction
+pdfplumber>=0.10.0     # Table extraction
+
+# NLP & Embeddings
+sentence-transformers>=2.3.0  # Local embeddings
+torch>=2.0.0           # Required by sentence-transformers
+transformers>=4.30.0   # Required by sentence-transformers
+tiktoken>=0.5.0         # Token counting
+
+# Vector Search
+faiss-cpu>=1.7.0       # FAISS vector index
+rank-bm25>=0.2.0       # BM25 keyword retrieval
+numpy>=1.24.0
+
+# LLM (optional, mock fallback available)
+# Uncomment if using OpenAI:
+# openai>=1.0.0
+
+# Web UI (optional)
+streamlit>=1.25.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+loguru>=0.7.0
